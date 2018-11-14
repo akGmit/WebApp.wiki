@@ -1,12 +1,13 @@
 Welcome to the WebApp wiki!
-
-TODO:
-Main Page - DONE
-Manage Courses Page - DONE (todo: delete course, show students)
-Add Course Page - DONE (todo: validation; after successful adding of course, return to Manage Course page)
-Course Student Details Page
-Manage Students Page (todo: All Details = Full Student Page; Delete)
-Add Student Page
-Implement Neo4j DAO
-Full Students Page
-Exception handling
+<br/>
+TODO:<br/>
+**Main Page** - _**DONE**_<br/>
+**Manage Courses Page** - _**DONE**_ (todo: delete course, show students)<br/>
+**Add Course Page** - _**DONE**_ (todo: validation; after successful adding of course, return to Manage Course page)<br/>
+**Course Student Details Page**<br/>
+**Manage Students Page** (todo: All Details = Full Student Page; Delete)<br/>
+**Add Student Page**<br/>
+**Implement Neo4j DAO**<br/>
+**Full Students Page**<br/>
+**Exception handling**
+***
